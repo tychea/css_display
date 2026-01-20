@@ -1,0 +1,148 @@
+:root {
+	--background-color: rgb(50, 52, 62);
+}
+
+* {
+	box-sizing: border-box;
+	font-family: 'Google Sans', sans-serif;
+	margin: 0;
+}
+html,
+body {
+	height: 100%;
+	overflow: hidden; /* Disable page scroll */
+}
+button,
+a,
+input,
+textarea {
+	touch-action: manipulation;
+}
+/* Chrome, Edge, Safari */
+.showBlock::-webkit-scrollbar {
+	display: none;
+}
+
+/* Firefox */
+.showBlock {
+	scrollbar-width: none;
+}
+
+/* General */
+.showBlock {
+	overflow-y: auto;
+	-ms-overflow-style: none; /* Old Edge */
+}
+
+.buttonWrapper {
+	display: flex;
+	position: fixed;
+	width: 100%;
+	bottom: 0;
+	left: 0;
+}
+.showBlock {
+	flex: 1;
+	overflow-y: scroll;
+	margin-bottom: 54px;
+	/* margin-top: 30px; */
+}
+.mainContainer {
+	height: 100%;
+	display: flex;
+	flex-flow: column;
+}
+.option1 {
+	height: 56px;
+
+	border: none;
+	display: flex;
+	flex-flow: column;
+	justify-content: center;
+	flex: 1;
+	font-weight: 700;
+	background-color: var(--background-color);
+	align-items: center;
+}
+.option1 img {
+	height: 24px;
+	opacity: 50%;
+}
+.option1 span {
+	color: white;
+	font-size: 12px;
+	opacity: 50%;
+}
+.navBarWrapper,
+.showBlock {
+	padding: 20px;
+}
+
+hr {
+	margin: 0 10px;
+}
+.selectedBtn > img,
+.selectedBtn > span {
+	opacity: 100%;
+}
+.showBlock > p {
+	padding: 20px 20px;
+	margin: 20px 0px;
+	background-color: azure;
+	border: 1px solid black;
+}
+.showInline > p {
+	display: inline;
+}
+.showInlineBlock > p {
+	display: inline-block;
+}
+
+/* web,tablet view */
+@media (min-width: 768px) {
+	.navBarWrapper,
+	.showBlock {
+		padding: 20px 30px;
+	}
+
+	.buttonWrapper {
+		position: static;
+		width: fit-content;
+		flex: 1;
+	}
+	.navBarWrapper {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		background-color: var(--background-color);
+	}
+	hr {
+		display: none;
+	}
+	.option1,
+	h1 {
+		flex: 1;
+		color: white;
+	}
+	.option1 {
+		background: none;
+	}
+	/* .option1 > img,
+	.option1 > span {
+		opacity: 100%;
+	} */
+	.showBlock {
+		margin-bottom: 0;
+	}
+}
+/* web,tablet view */
+@media (min-width: 1200px) {
+	body {
+		background-color: #f4f4f4;
+	}
+	.mainContainer {
+		background-color: white;
+		max-width: 1200px;
+		margin: 0 auto;
+	}
+}
