@@ -1,2 +1,2 @@
-# css_display
+# css-display
 playing around with display inline, block and inline-block
